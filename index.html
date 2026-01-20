@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERSONAL PORTFOLIO</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div id="header">
+    <div class="container">
+        <nav>
+            <img src="smlogo.png" class="logo" alt="Personal Logo">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-container">
+            <div class="header-text" id="home">
+                <p>BCA STUDENT</p>
+                <h1>Hi, I'm <span>Sri</span> Monish<br></h1>
+                <!-- From Coimbatore -->
+                
+            </div>
+            <!-- <p style="font-size: 40px;
+margin-top: 20px;">an engineering student!</p> -->
+            <div class="header-image"></div>
+        </div>
+    </div>
+</div>
+
+
+  <!-- About Section -->
+<section id="about">
+    <div class="container">
+        <div class="row">
+            
+            <!-- LEFT: IMAGE -->
+            <div class="about-col-1">
+                <img src="portpic.jpg" alt="Sri Monish">
+            </div>
+
+            <!-- RIGHT: CONTENT -->
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+
+                <p>
+                    I am a BCA student specializing in Computer Applications. I have a strong foundation in programming languages such as Python and Java. I enjoy solving problems, building efficient solutions, and continuously learning new technologies. I am seeking an entry-level opportunity where I can apply my skills, gain practical industry exposure, and grow as a software professional.
+                </p>
+
+                <!-- Tabs -->
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('Education')">Education</p>
+                </div>
+
+                <!-- Skills -->
+                <div class="tab-contents active-tab" id="Skills">
+                    <ul>
+                        <li><span>PROGRAMMING LANGUAGES:</span> Java, Python</li>
+                        <li><span>WEB DEVELOPMENT:</span> Developing responsive and interactive websites using HTML, CSS, JavaScript</li>
+                        <li><span>TOOLS & TECHNOLOGIES:</span> Canva, Firebase, MongoDB Atlas</li>
+                    </ul>
+                </div>
+
+                <!-- Education -->
+                <div class="tab-contents" id="Education">
+                    <ul>
+                        <li><span>BCA:</span> NALLAMUTHU GOUNDER MAHALINGAM COLLEGE (2023 - Present)</li>
+                        <li><span>SSLC:</span> GOVERNMENT HIGHER SECONDARY SCHOOL - VADASITHUR (2019 - 2021)</li>
+                        <li><span>HSC:</span> GOVERNMENT HIGHER SECONDARY SCHOOL - VADASITHUR (2022 - 2023)</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Portfolio Section -->
+
+<section id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+        <div id="image-carousel">
+            <div id="image-slide">
+                <img src="PROJECTIMG.jpg" alt="Project 1">
+                <div class="layer">
+                    <h3>DYNAMIC CONTENT PUBLISHING SYSTEM </h3>
+                    <p>Developed a dynamic content publishing system that allows users to create, manage, and update content in real time through an interactive web interface.</p>
+                    <a href="https://github.com/srimonish483/Dynamic-content-publishing-system" target="_blank">
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+           
+            
+          
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<!-- Contact Section -->
+<section id="contact">
+    <div class="container">
+        <div class="row">
+
+            <!-- LEFT SIDE -->
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:srimonish.483@gmail.com">
+                        srimonish.483@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+919043881483">
+                        90438 81483
+                    </a>
+                </p>
+
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/chiron_rider_483?igsh=NHNidWgyNDYwamky" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/srimonish-tsm-1143273a7" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/srimonish483" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+
+                <a href="withoutpic.pdf" download class="btn btn2">
+                    Download CV
+                </a>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="contact-right">
+                <form id="contact-form"
+                      action="https://formspree.io/f/mbddkayv"
+                      method="POST">
+
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+                    <button type="submit" class="btn btn2">
+                        Submit
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<div class="copyright">
+    <p>&copy; 2026 Sri Monish</p>
+</div>
+
+    <script>
+     function opentab(tabname) {
+            const tablinks = document.querySelectorAll(".tab-links");
+            const tabcontents = document.querySelectorAll(".tab-contents");
+            tablinks.forEach(link => link.classList.remove("active-link"));
+            tabcontents.forEach(content => content.classList.remove("active-tab"));
+            document.querySelector(`.tab-links[onclick="opentab('${tabname}')"]`).classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    
+        document.addEventListener('DOMContentLoaded', () => {
+            opentab('Skills');
+        });
+
+        
+    </script>
+
+</body>
+</html>
